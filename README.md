@@ -1,6 +1,6 @@
 # Hi there, I'm Anita 👋
 
-### Aspiring Software Developer | Java • PHP • Web Development | MCA @ GCE Aurangabad
+### Aspiring Software Developer | Java • PHP • Web Development | MCA @ Government College of Engineering, Aurangabad
 
 ---
 
@@ -67,13 +67,6 @@
 
 - 🤖 **Artificial Intelligence and Machine Learning** — YHills Edutech *(June 2025)*
 - 🧠 **Career Essentials in Generative AI** — Microsoft & LinkedIn Learning *(March 2026)*
-
----
-
-## 📊 GitHub Stats
-
-![Anita's GitHub Stats](https://github-readme-stats.vercel.app/api?username=anita-dhut&show_icons=true&theme=tokyonight&hide_border=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=anita-dhut&layout=compact&theme=tokyonight&hide_border=true)
 
 ---
 
